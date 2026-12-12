@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.bak
+marca_*.json
+marca_*.jpg
+marca_*.jpeg
+marca_*.png
+marca_*.gif
+marca_*.webp
